@@ -47,6 +47,11 @@
       "id": "gulanthys@fluxdown-douyin",
       "repo": "gulanthys/fluxdown-douyin",
       "tags": ["resolver", "video", "douyin", "live"]
+    },
+    {
+      "id": "g9wp@filename-sanitizer",
+      "repo": "g9wp/FluxFnameSan",
+      "tags": ["filename", "sanitizer"]
     }
   ]
 }
