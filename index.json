@@ -1,7 +1,7 @@
 {
   "indexId": "252c2b9e-c113-42d2-b1b5-3bf8bdb01866",
-  "sequence": 42,
-  "updated": "2026-12-03T03:03:29.000Z",
+  "sequence": 43,
+  "updated": "2026-12-07T13:36:41.000Z",
   "entries": [
     {
       "pluginId": "fluxdown@ytdlp",
@@ -1161,6 +1161,32 @@
       "permissions": [
         "browserRules"
       ],
+      "sigScheme": "none",
+      "sigstoreBundleRef": ""
+    },
+    {
+      "pluginId": "g9wp@filename-sanitizer",
+      "version": "0.2.0",
+      "sequence": 43,
+      "contentHash": "sha256:d0ae90e8f85a87876df5ac7602d2652f468b445e8391e24b8982cec4e3162b4e",
+      "minAppVersion": "0.6.10",
+      "name": "文件名净化器",
+      "description": "下载开始前按可配置规则净化文件名：全角替换非法字符、自定义首尾截断、Windows 保留名与首尾点/空格处理。",
+      "author": "g9wp",
+      "homepage": "https://github.com/g9wp/FluxFnameSan",
+      "mirrors": [
+        "https://github.com/g9wp/FluxFnameSan/releases/download/v0.2.0/g9wp%40filename-sanitizer-0.2.0.fxplug"
+      ],
+      "publishTime": "2026-12-07T13:36:41.000Z",
+      "yanked": "none",
+      "tags": [
+        "filename",
+        "sanitizer"
+      ],
+      "permissions": [
+        "intercept"
+      ],
+      "networkHosts": [],
       "sigScheme": "none",
       "sigstoreBundleRef": ""
     }
