@@ -57,6 +57,11 @@
       "id": "ancho5515@smart-range",
       "repo": "Ancho5515/fluxdown-plugin-smart-range",
       "tags": ["interceptor", "http", "range", "download", "accelerator"]
+    },
+    {
+      "id": "duwai@baidu-pan",
+      "repo": "libingtong/fluxdown-duwai",
+      "tags": ["resolver", "netdisk", "baidu", "baidupan", "cloud-drive", "share", "subscription", "nas"]
     }
   ]
 }
