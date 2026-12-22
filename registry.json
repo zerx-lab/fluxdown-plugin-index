@@ -67,6 +67,11 @@
       "id": "duwai@baidu-pan",
       "repo": "libingtong/fluxdown-duwai",
       "tags": ["resolver", "netdisk", "baidu", "baidupan", "cloud-drive", "share", "subscription", "nas"]
+    },
+    {
+      "id": "zz-eo-cdn-proxy@fluxdown-resolver",
+      "repo": "GSJNZH/fluxdown-eo-cdn-proxy",
+      "tags": ["resolver", "proxy", "cdn", "edgeone", "download"]
     }
   ]
 }
