@@ -1456,13 +1456,7 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": "",
-      "localizations": {
-        "ru": {
-          "name": "Поиск и загрузка из GitHub",
-          "description": "Ищет репозитории GitHub по ключевым словам или адресу, показывает релизы и их файлы и передаёт их в FluxDown. Поддерживает проверку и настройку префиксов загрузки."
-        }
-      }
+      "sigstoreBundleRef": ""
     },
     {
       "pluginId": "zz-eo-cdn-proxy@fluxdown-resolver",
@@ -1540,7 +1534,13 @@
       "permissions": [],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Прокси загрузок через EdgeOne CDN",
+          "description": "Заменяет ссылки из настроенного списка на ссылки через прокси EdgeOne CDN с краткосрочным токеном HMAC-SHA256."
+        }
+      }
     },
     {
       "pluginId": "duwai@baidu-pan",
@@ -1637,7 +1637,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Поиск и загрузка из GitHub",
+          "description": "Ищет репозитории GitHub по ключевым словам или адресу, показывает релизы и их файлы и передаёт их в FluxDown. Поддерживает проверку и настройку префиксов загрузки."
+        }
+      }
     },
     {
       "pluginId": "duwai@baidu-pan",
@@ -1670,7 +1676,13 @@
       ],
       "networkHosts": [],
       "sigScheme": "none",
-      "sigstoreBundleRef": ""
+      "sigstoreBundleRef": "",
+      "localizations": {
+        "ru": {
+          "name": "Облако Baidu",
+          "description": "Войдите по QR-коду через приложение Baidu Netdisk, чтобы скачивать файлы и папки из облака в несколько потоков через FluxDown. Плагин использует протокол Synology NAS. Для загрузки без ограничения скорости нужна подписка Synology NAS (79 юаней в год). Вход, просмотр файлов, перенос и подписки доступны в разделе «Облако Baidu» на левой панели FluxDown."
+        }
+      }
     }
   ]
 }
